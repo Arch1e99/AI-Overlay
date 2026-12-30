@@ -61,7 +61,7 @@ A desktop screen-overlay assistant built with Python and the Google Gemini API, 
 
 5. Run the application:
    ```bash
-   python overlay_ai_3.py
+   python overlay_ai.py
    ```
 
 ## Build Executable (Optional)
@@ -78,7 +78,7 @@ The compiled executable will be placed in the `dist/` directory.
 
 ```text
 AI-Overlay/
-├── overlay_ai_3.py      # Main application source code
+├── overlay_ai.py      # Main application source code
 ├── AI_Overlay.spec      # PyInstaller build configuration
 ├── requirements.txt     # Python dependencies
 ├── api_key.example.txt  # Optional placeholder template for the API key
